@@ -23,7 +23,7 @@ export async function FeaturedProject() {
             Curated <GradientWord>work</GradientWord>
           </h2>
           <p className="mt-4 max-w-sm text-[0.82rem] leading-6 text-muted">
-            Three studies here. The rest of the set is one step further.
+            Here are three. The rest are on the projects page.
           </p>
         </div>
         <ArrowPill href="/projects" className="shrink-0">

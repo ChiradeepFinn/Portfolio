@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { breadcrumbGraph, withCanonical } from '@/lib/seo';
 import { getPhotographs } from '@/lib/content';
-import { photographyWorld } from '@/lib/data/worlds';
 import { listPublicImages } from '@/lib/public-images';
 import { isBlank } from '@/lib/present';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -12,7 +11,8 @@ import { PhotographyIntro } from '@/components/worlds/PhotographyIntro';
 
 export const metadata: Metadata = withCanonical('/archive/photography', {
   title: 'Photography',
-  description: photographyWorld.lead,
+  description:
+    'Photographs from the folder — ordinary light, held a little longer. A quiet gallery of frames kept for how they look, not for a caption story.',
 });
 
 export default async function PhotographyPage() {

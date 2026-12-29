@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { withCanonical } from '@/lib/seo';
 import { getTracks } from '@/lib/content';
 import { musicInspirations } from '@/lib/data/music-inspirations';
-import { musicWorld } from '@/lib/data/worlds';
 import { Section } from '@/components/layout/Section';
 import { ArtistProfileCard } from '@/components/music/ArtistProfileCard';
 import { Reveal } from '@/components/ui/Reveal';
@@ -10,7 +9,8 @@ import { MusicIntro } from '@/components/worlds/MusicIntro';
 
 export const metadata: Metadata = withCanonical('/music', {
   title: 'Music',
-  description: musicWorld.lead,
+  description:
+    'I record at home, mostly at night. Original compositions, demos, and production experiments. A title appears here only when there is a recording to name.',
 });
 
 export default async function MusicPage() {

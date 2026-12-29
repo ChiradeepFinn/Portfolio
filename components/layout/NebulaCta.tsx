@@ -255,7 +255,7 @@ export function NebulaCta() {
       </div>
 
       <p className="eyebrow absolute top-5 right-[max(2.5rem,calc((100%-82rem)/2+1.25rem))] z-10 font-normal tracking-[0.32em] whitespace-nowrap text-[0.65rem] text-muted-2 md:right-[max(3.75rem,calc((100%-82rem)/2+2.5rem))]">
-        Have an idea<span className="tracking-normal">...</span>
+        Got an idea?
       </p>
 
       <div className="relative mx-auto flex w-full max-w-[40rem] flex-col items-center px-6 py-[clamp(3.25rem,5.5vw,4.25rem)]">
@@ -264,7 +264,7 @@ export function NebulaCta() {
             id="nebula-cta-title"
             className="display mx-auto mt-4 max-w-[12ch] text-balance text-[clamp(2.35rem,4.6vw,3.6rem)] text-foreground"
           >
-            Have something <span className="italic">to build.</span>
+            Want to build <span className="italic">something?</span>
           </h2>
         </Reveal>
         <Reveal delay={0.12} className="mt-6">

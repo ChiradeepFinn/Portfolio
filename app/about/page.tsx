@@ -76,14 +76,10 @@ export default async function AboutPage() {
                 {identity.shortName} is the other name you&apos;ll see. Same person.
               </p>
               <p className="body-copy mt-4">
-                Based in {identity.location}. Most of what I make sits at the edges between disciplines -
-                where an interface decision is really a psychology decision, where a chord progression is
-                really an engineering constraint, where a photograph and a line of code are both attempts to
-                notice something clearly.
+                Based in {identity.location}. I like it when different things mix, like design with psychology, music with engineering, or photos with code.
               </p>
               <p className="body-copy mt-4">
-                I don&apos;t keep AI, web, music, writing, photography, and research as separate careers.
-                They&apos;re one practice. This site is where that practice stays in one place.
+                AI, web, music, writing, photography and research all feel connected to me, so I put them in one place.
               </p>
             </div>
             <ul className="mt-7 flex flex-wrap gap-2 sm:mt-8">
@@ -162,7 +158,7 @@ export default async function AboutPage() {
           id="places-heading"
           className="display max-w-xl text-balance text-[clamp(1.7rem,3.4vw,2.5rem)] text-foreground"
         >
-          The work, filed in <GradientWord>different rooms.</GradientWord>
+          Everything else, <GradientWord>by topic.</GradientWord>
         </h2>
         <ul className="mt-12 grid w-full max-w-xs grid-cols-2 gap-2 sm:mt-14 sm:max-w-md sm:grid-cols-3 sm:gap-2.5 lg:max-w-lg lg:grid-cols-4 lg:gap-3">
           {places.map((place) => (

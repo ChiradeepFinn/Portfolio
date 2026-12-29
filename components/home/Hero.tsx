@@ -34,20 +34,20 @@ export function Hero() {
         </Link>
 
         <h1 className="display mt-6 text-balance text-[clamp(1.85rem,4.5vw,3.85rem)] leading-[1.05] text-foreground sm:mt-7">
-          <BlurText text="Technology that" />{' '}
-          <BlurText text="feels" className="italic" startDelay={110} />{' '}
-          <BlurText text="human." startDelay={165} />
+          <BlurText text="I like building" />{' '}
+          <BlurText text="AI" className="italic" startDelay={110} />{' '}
+          <BlurText text="and web things." startDelay={165} />
           <br />
           <span className="italic">
-            <BlurText text="Creativity that actually ships." startDelay={230} />
+            <BlurText text="I make music and art too." startDelay={230} />
           </span>
         </h1>
 
         <p className="mt-7 flex flex-wrap items-center justify-center gap-x-2 gap-y-2.5 text-[0.8rem] text-muted sm:mt-8 sm:gap-x-2.5 sm:text-sm">
-          <span>Hello, I&apos;m</span>
+          <span>Hey, I&apos;m</span>
           <span className="font-semibold text-foreground">{identity.firstName}</span>
           <ProfileHi />
-          <span>, a {identity.role}</span>
+          <span>, from India</span>
         </p>
 
         <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:mt-8 sm:gap-3">

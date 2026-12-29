@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { breadcrumbGraph, withCanonical } from '@/lib/seo';
 import { getArtworks } from '@/lib/content';
-import { artworkWorld } from '@/lib/data/worlds';
 import { listPublicImages } from '@/lib/public-images';
 import { isBlank } from '@/lib/present';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -12,7 +11,8 @@ import { ArtworkIntro } from '@/components/worlds/ArtworkIntro';
 
 export const metadata: Metadata = withCanonical('/archive/artwork', {
   title: 'Artwork',
-  description: artworkWorld.lead,
+  description:
+    'Canvas and texture, kept beside the photographs because they come from the same attention — colour studies and painted surfaces from that looking practice.',
 });
 
 export default async function ArtworkPage() {

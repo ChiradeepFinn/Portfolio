@@ -111,8 +111,7 @@ function MusicPreview({ track }: { readonly track: Track | null }) {
             I record at home, mostly at night.
           </p>
           <p className="mt-5 text-[clamp(1.05rem,1.35vw,1.2rem)] leading-[1.55] text-muted lg:mt-6">
-            Soft dream-pop loops when the house is quiet, bedroom takes that never leave the room,
-            then something cinematic or ambient if the night runs long enough.
+            Dream-pop loops, bedroom takes, and sometimes something cinematic or ambient.
           </p>
         </div>
 
@@ -120,8 +119,7 @@ function MusicPreview({ track }: { readonly track: Track | null }) {
           <div>
             <DawMarks />
             <p className="mt-4 text-sm leading-relaxed text-muted lg:mt-5">
-              BandLab on the couch, FL Studio when I sit down properly, Cakewalk for the desk
-              session. Whatever is already open usually wins.
+              I use BandLab on the couch, FL Studio when I sit down properly, and Cakewalk at the desk.
             </p>
           </div>
 
@@ -154,7 +152,7 @@ function MusicPreview({ track }: { readonly track: Track | null }) {
 function BooksPreview({ book }: { readonly book: Book | null }) {
   const description =
     book?.title === 'The Inward Silhouette'
-      ? 'You recognize a person by their outline. But outlines don’t show what’s breaking, building, or quietly unraveling inside. This book lives in that gap between the self the world sees and the one that never surfaces. A mirror you didn’t know you were holding.'
+      ? 'The Inward Silhouette is about the gap between how you come across and who you feel you are.'
       : booksWorld.homeLead;
 
   return (
@@ -182,7 +180,7 @@ function BooksPreview({ book }: { readonly book: Book | null }) {
         <div className="w-full min-w-0">
           {book?.title === 'The Inward Silhouette' ? (
             <p className="mb-3 font-display text-[clamp(1.15rem,1.4vw,1.35rem)] leading-snug text-foreground italic">
-              A treasure born from my imagination..
+              I wrote this one.
             </p>
           ) : null}
           <p className="text-[clamp(1.05rem,1.25vw,1.3rem)] leading-[1.55] text-muted">{description}</p>
@@ -315,11 +313,10 @@ function FramesPreview() {
             <PictureBounce images={artworks.slice(0, 6)} />
             <div className="max-w-md lg:max-w-none lg:justify-self-end">
               <p className="text-sm leading-relaxed text-muted">
-                These drawings got tired of living in a folder.
+                Some of my drawings.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-muted">
-                Six of them talked their way onto the homepage. They are not a series. They just showed up
-                and would not leave. The rest are on the artwork page, acting innocent.
+                Six are here. The rest are on the artwork page.
               </p>
             </div>
           </div>

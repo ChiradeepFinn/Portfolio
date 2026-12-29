@@ -30,9 +30,9 @@ export const seedProjects: readonly Project[] = [
     updated: '2026',
     status: 'Study',
     role: '-',
-    hook: 'One quest, sized to the time you have.',
+    hook: 'Not sure what to do next?',
     summary:
-      'A quest system that builds one doable action from interests, time, and place, then remembers what you actually did so the next one is not a repeat.',
+      'It gives you one doable thing and remembers when you’ve done it.',
     description:
       'What if an assistant did not tell you what to watch next, but gave you something worth doing?',
     highlights: [
@@ -56,9 +56,9 @@ export const seedProjects: readonly Project[] = [
     updated: '2026',
     status: 'Study',
     role: '-',
-    hook: 'Photo to music to language to image.',
+    hook: 'What would a photo sound like?',
     summary:
-      'A creative system that reads atmosphere, rhythm, and structure in one medium and constructs another, then lets a second person challenge that reading.',
+      'This one translates between photos, music, text and images.',
     description: 'A photograph becomes music. Music becomes language. Language becomes an image.',
     highlights: [
       'Image, audio, and text share one semantic layer. The output is an interpretation, not a file conversion.',
@@ -81,7 +81,7 @@ export const seedProjects: readonly Project[] = [
     updated: '2026',
     status: 'Study',
     role: '-',
-    hook: 'Which five frames belong.',
+    hook: 'Which five photos should you keep?',
     summary:
       'A photography workspace that clusters a shoot, ranks what remains against composition and your own keeps, then sequences the frames that belong together.',
     description:
@@ -107,9 +107,9 @@ export const seedProjects: readonly Project[] = [
     updated: '2026',
     status: 'Study',
     role: '-',
-    hook: 'One next action, always named.',
+    hook: 'What should you learn first?',
     summary:
-      'A learning system that turns a broad goal into a prerequisite graph, maps resources onto the nodes, and answers one question: what now?',
+      'Tell it your goal and it maps out what to learn first.',
     description: 'The internet has infinite learning resources. The problem is knowing what to learn next.',
     highlights: [
       'A goal becomes a graph of concepts and dependencies, not a syllabus and not a list of search results.',
@@ -132,7 +132,7 @@ export const seedProjects: readonly Project[] = [
     updated: '2026',
     status: 'Study',
     role: '-',
-    hook: 'Every version, and why it changed.',
+    hook: 'Keep every version of a song, and why you changed it.',
     summary:
       'A workspace for the passes of a song - demos, vocals, mixes - with the reason each one changed kept on the version where it happened.',
     description: 'Songs are not created in one file. They are created through hundreds of decisions.',

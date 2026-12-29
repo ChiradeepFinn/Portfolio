@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { bookGraph, breadcrumbGraph, withCanonical } from '@/lib/seo';
 import { getBooks } from '@/lib/content';
-import { booksWorld } from '@/lib/data/worlds';
 import { Section } from '@/components/layout/Section';
 import { BooksIntro } from '@/components/worlds/BooksIntro';
 
 export const metadata: Metadata = withCanonical('/archive/books', {
   title: 'Books',
-  description: booksWorld.lead,
+  description:
+    'Writing that left the notebook. Titles appear here with the edition details that belong to them — publisher, place, and year when those facts are on record.',
 });
 
 export default async function BooksPage() {
@@ -32,7 +32,7 @@ export default async function BooksPage() {
       {further.length > 0 || untitled ? (
         <Section id="shelf" border="top" width="narrow" labelledBy="shelf-heading">
           <h2 id="shelf-heading" className="display text-[clamp(1.6rem,3vw,2.2rem)] text-foreground">
-            The rest of the shelf
+            My other book
           </h2>
           {further.length > 0 ? (
             <ul className="mt-8 grid gap-10">
@@ -47,7 +47,7 @@ export default async function BooksPage() {
           ) : null}
           {untitled ? (
             <p className="mt-8 text-sm leading-relaxed text-muted">
-              Another published book belongs here. Its title is not in the site record yet, so it is not given one.
+              I have a second published book. I haven&apos;t added its title yet.
             </p>
           ) : null}
         </Section>

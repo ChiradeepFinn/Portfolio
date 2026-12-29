@@ -13,7 +13,7 @@ export default function NotFound() {
     <Section className="pt-44 text-center">
       <p className="eyebrow text-muted-2">404</p>
       <h1 className="display mt-5 text-[clamp(2rem,5vw,3.4rem)] text-foreground">
-        This one doesn&apos;t exist <GradientWord>yet.</GradientWord>
+        That page isn&apos;t here <GradientWord>yet.</GradientWord>
       </h1>
       <p className="body-copy mx-auto mt-5 max-w-sm">
         The page you were looking for isn&apos;t here. The archive is a good place to start again.

@@ -96,7 +96,7 @@ export function JournalWall({
       <div className="flex w-full items-center justify-between gap-4">
         <div className="min-w-0 max-w-xl flex-1">
           <h2 className="display text-[clamp(1.5rem,3.2vw,2.55rem)] text-foreground">Leave a line.</h2>
-          <p className="mt-2 font-display text-[1.05rem] italic text-muted">Come write one line.</p>
+          <p className="mt-2 font-display text-[1.05rem] italic text-muted">Leave a short note.</p>
         </div>
         {showLeave && (
           <div className="shrink-0">

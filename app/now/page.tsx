@@ -32,7 +32,7 @@ export default function NowPage() {
             What I&apos;m doing <GradientWord>at the moment.</GradientWord>
           </>
         }
-        description="A snapshot rather than a résumé. It changes when the work changes."
+        description="What I’m up to lately."
         width="narrow"
       />
 

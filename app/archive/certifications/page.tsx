@@ -26,8 +26,8 @@ export default async function CertificationsPage() {
       {crumbGraph ? <JsonLd data={crumbGraph} /> : null}
       <PageHeader
         eyebrow="Certifications"
-        title="The proof shelf."
-        description="Kept short on purpose. Credentials are context for the work, not the argument for it."
+        title="Certificates."
+        description="A short list of courses and credentials."
         atmosphere="atmos-spotlight"
         trail={<Breadcrumbs crumbs={crumbs} />}
       />

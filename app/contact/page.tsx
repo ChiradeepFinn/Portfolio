@@ -53,7 +53,7 @@ const faqs = [
   {
     question: 'What is worth emailing about?',
     answer:
-      'A clear ask with context: a product surface that needs design and engineering together, a creative-tech build, or a music or visual collaboration. Mass outreach and "let\'s sync sometime" notes get a slower reply, if any.',
+      'Tell me what you need and a bit of context, whether it’s a web project, a creative tech build, or music or art. Mass emails may not get a reply.',
   },
   {
     question: 'How fast do you respond, and where?',
@@ -75,10 +75,10 @@ export default function ContactPage() {
         eyebrow="Contact"
         title={
           <>
-            Say something. <GradientWord>I actually read these.</GradientWord>
+            Say hi. <GradientWord>I read these.</GradientWord>
           </>
         }
-        description="Work, collaboration, a question, or a record you think I should hear - all of it is welcome."
+        description="Work, collabs, questions or song recommendations are all welcome."
         atmosphere="atmos-spotlight"
         density="compact"
       />

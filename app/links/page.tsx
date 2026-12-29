@@ -20,7 +20,7 @@ export default function LinksPage() {
         eyebrow="Links"
         title={
           <>
-            Everywhere else <GradientWord>I exist.</GradientWord>
+            Other places <GradientWord>you can find me.</GradientWord>
           </>
         }
         width="narrow"

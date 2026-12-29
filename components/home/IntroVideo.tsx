@@ -38,7 +38,7 @@ export function IntroVideo() {
       <div className="grid items-center gap-10 sm:grid-cols-[minmax(0,0.82fr)_minmax(0,1.4fr)] sm:gap-12 lg:gap-16">
         <Reveal>
           <h2 className="display text-[clamp(1.85rem,3.2vw,2.55rem)] text-foreground">
-            Yea..It&apos;s Me <span aria-hidden="true">😊</span>
+            Yep, it&apos;s me <span aria-hidden="true">😊</span>
           </h2>
           <p className="mt-2 font-display text-[1.05rem] italic text-muted">Come hang for a minute.</p>
           <button
@@ -57,9 +57,7 @@ export function IntroVideo() {
             {playing ? 'Pause' : 'Play'}
           </button>
           <p className="mt-4 max-w-[26rem] text-[0.84rem] leading-relaxed text-muted">
-            This is me, beyond the portfolio. A visual introduction to the ideas I explore, the things I
-            create, and the questions that keep me curious. Technology, music, photography, writing, and
-            everything in between - brought together in one frame.
+            A quick intro to me and the stuff I&apos;m into: tech, music, photography, writing and more.
           </p>
         </Reveal>
 
