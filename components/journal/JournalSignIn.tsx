@@ -57,7 +57,7 @@ export function JournalSignIn({
     <div>
       <div className="flex items-start justify-between gap-4">
         <p id={titleId} className="font-display text-[1.65rem] leading-none text-foreground">
-          Come write one line.
+          Leave a short note.
         </p>
         {onClose && (
           <button

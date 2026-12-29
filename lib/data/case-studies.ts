@@ -59,7 +59,7 @@ const studies: Record<string, CaseStudyContent> = {
     problemLabel: 'Another thing to watch',
     problemLines: ['Another video.', 'Another song.', 'Another post.', 'Another article.'],
     problem: [
-      'Recommendation systems are built to keep a session going. Sidequest refuses that job. The question on the screen is what to do once the phone is down.',
+      'Most recommendations try to keep you scrolling. Sidequest is for what to do after you put the phone down.',
       'A vague wish to make something becomes one action with a time, a place, and the materials it needs. The page stays thin so it cannot become the afternoon.',
     ],
     features: [
@@ -106,7 +106,7 @@ Next               A night photography quest`,
         diagram: `Discover → Accept → Do → Complete → Remember → Return`,
       },
     ],
-    stackLabel: 'Built to leave the screen',
+    stackLabel: 'Meant to get you off your phone',
     stackIntro:
       'One codebase ships as a native app and as a site, because a quest is accepted on a phone and read later in a browser. What is unusual is the split: the quest engine decides what is allowed, and the model only writes inside that shape.',
     stackLayout: 'reasons',
@@ -178,7 +178,7 @@ Next               A night photography quest`,
     problemLines: ['Photographers get image tools.', 'Musicians get audio tools.', 'Writers get a page.'],
     problem: [
       'Each of those tools is good at its own file. None of them can hold what the file is doing - the pace, the color, the pressure - and rebuild it as something else.',
-      'Synesthesia is the translator in the gap. A photograph is read, then heard. The distance between the two is the piece.',
+      'Synesthesia translates between them. It reads a photo and turns it into sound, and the differences are the fun part.',
     ],
     features: [
       {
@@ -250,7 +250,7 @@ type Transformation = {
       },
     ],
     hard: {
-      title: 'There is no shared file format for a feeling',
+      title: 'Files don’t store feelings',
       problem:
         'Image, sound, and language do not share a file format that preserves atmosphere. A direct conversion throws the meaning away and keeps the container.',
       solution:
@@ -288,10 +288,10 @@ type Transformation = {
   framework: {
     kind: 'Web app',
     pitch: 'The difficult part of photography isn’t taking 500 photographs. It’s knowing which five matter.',
-    problemLabel: 'The card is full',
+    problemLabel: 'Too many photos',
     problemLines: ['Duplicates.', 'Soft frames.', 'The same moment, three ways.', 'Two different pictures in one folder.'],
     problem: [
-      'Taking the photograph got cheap. Deciding which one belongs in the edit did not. Framework starts when the card comes out of the camera.',
+      'Taking photos is easy. Picking the good ones isn’t. Framework helps once you’re done shooting.',
       'It clusters, then ranks, then waits. A sharp frame is a fact. Whether it is the frame is the photographer’s call, and the software is not allowed to collapse those into one number.',
     ],
     features: [
@@ -524,7 +524,7 @@ One next action`,
     problemLabel: 'Seven files, no reason',
     problemLines: ['demo.wav', 'demo2.wav', 'new chorus.wav', 'final.wav', 'final-final.wav', 'actual-final.wav'],
     problem: [
-      'The folder can count them. It cannot say why the second synth left, or why a vocal stayed when the timing was wrong and the feeling was right.',
+      'A folder can’t tell you why you cut the second synth, or kept a vocal with off timing because it felt right.',
       'STEM keeps the song as the unit. Every bounce stays, in order, with the sentence written on the version where the decision happened.',
     ],
     features: [
@@ -569,7 +569,7 @@ One next action`,
         ],
       },
     ],
-    stackLabel: 'A desk, not a feed',
+    stackLabel: 'A workspace, not a feed',
     stackIntro:
       'Audio first. The rest of the stack exists so a waveform and the reason beside it can live in the same view, and so nothing gets overwritten to save a filename.',
     stackLayout: 'reasons',
@@ -596,7 +596,7 @@ One next action`,
       },
     ],
     hard: {
-      title: 'A waveform is not a reason',
+      title: 'A waveform doesn’t tell you why',
       problem:
         'Storing audio is ordinary. The hard part is keeping the creative context: why this pass replaced the last one, and which take was kept for the feeling rather than the timing.',
       solution:

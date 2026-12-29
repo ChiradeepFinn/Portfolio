@@ -29,10 +29,10 @@ export const musicWorld = {
   href: '/music',
   anchor: '/music#working-order',
   enter: 'Enter the listening room',
-  headline: { before: 'Same ideas,', emphasis: 'different language.', after: '' },
-  lead: 'I record at home, mostly at night. Original compositions, demos, and production experiments. A title appears here only when there is a recording to name.',
+  headline: { before: 'Stuff I’ve', emphasis: 'recorded.', after: '' },
+  lead: 'Mostly stuff I recorded at home, from dream-pop to ambient.',
   homeLead:
-    'Original compositions, demos, and production experiments. A track is named when there is a file to stand behind.',
+    'My own songs, demos and experiments.',
   tags: ['Dream pop', 'Bedroom pop', 'Cinematic', 'Ambient'],
 } as const satisfies WorldCopy;
 
@@ -42,9 +42,9 @@ export const booksWorld = {
   href: '/archive/books',
   anchor: '/archive/books#the-inward-silhouette',
   enter: 'Open the shelf',
-  headline: { before: 'Published work,', emphasis: 'under its own title.', after: '' },
-  lead: 'Writing that left the notebook. Titles appear here with the edition details that belong to them — publisher, place, and year when those facts are on record.',
-  homeLead: 'Writing that left the notebook.',
+  headline: { before: 'Things I’ve', emphasis: 'published.', after: '' },
+  lead: 'My books, with publisher, place and year where I have them.',
+  homeLead: 'Books I’ve written.',
   tags: ['Published book'],
 } as const satisfies WorldCopy;
 
@@ -54,9 +54,9 @@ export const researchWorld = {
   href: '/archive/research',
   anchor: '/archive/research#investigations',
   enter: 'Read the investigations',
-  headline: { before: 'Questions I would rather', emphasis: 'test than assume.', after: '' },
-  lead: 'I explore questions at the intersection of machine learning and human creativity. My research investigates how models interpret musical emotion across different audio contexts, and how writers’ self-assessments of AI-assisted creative work align with independent evaluations.',
-  homeLead: "Yea.. these are the ones I'm still chasing.",
+  headline: { before: 'Questions I’d like to', emphasis: 'actually test.', after: '' },
+  lead: 'I’m interested in where machine learning meets creativity. One study looks at how models read emotion in music with and without vocals. The other looks at whether writers judge their AI-assisted stories the way independent readers do.',
+  homeLead: 'Two studies: one analyzed, one still in progress.',
   tags: ['Machine learning', 'Music emotion', 'Human-AI creativity'],
 } as const satisfies WorldCopy;
 
@@ -66,8 +66,8 @@ export const photographyWorld = {
   href: '/archive/photography',
   anchor: '/archive/photography#gallery',
   enter: 'View the photographs',
-  headline: { before: 'Looking at ordinary things', emphasis: 'a little longer.', after: '' },
-  lead: 'Photographs from the folder — ordinary light, held a little longer. A quiet gallery of frames kept for how they look, not for a caption story.',
+  headline: { before: 'Photos of', emphasis: 'everyday things.', after: '' },
+  lead: 'Some photos I like. Mostly ordinary things and light.',
   homeLead: 'A short look across the photographs, with artwork directly underneath.',
   tags: ['Photography', 'Artwork'],
 } as const satisfies WorldCopy;
@@ -78,8 +78,8 @@ export const artworkWorld = {
   href: '/archive/artwork',
   anchor: '/archive/artwork#gallery',
   enter: 'Enter the gallery',
-  headline: { before: 'Thinking out loud,', emphasis: 'in colour.', after: '' },
-  lead: 'Canvas and texture, kept beside the photographs because they come from the same attention — colour studies and painted surfaces from that looking practice.',
+  headline: { before: 'Playing around', emphasis: 'with colour.', after: '' },
+  lead: 'Paintings, colour studies and textures.',
   homeLead: 'Canvas and texture, beside the photographs.',
   tags: ['Canvas', 'Texture', 'Colour'],
 } as const satisfies WorldCopy;
@@ -90,10 +90,10 @@ export const philosophyWorld = {
   href: '/philosophy',
   anchor: '/philosophy#subjects',
   enter: 'Enter the shelf',
-  headline: { before: 'What is still mine', emphasis: 'when the model can answer?', after: '' },
-  lead: 'Essays and observations on creativity, identity, consciousness, and the practice of making. The subjects below are the territory I want to write into. They are not finished essays, and they are not quotations.',
+  headline: { before: 'What’s still mine', emphasis: 'when AI can answer?', after: '' },
+  lead: 'Things I want to write about: creativity, identity, consciousness and making stuff. These aren’t finished essays.',
   homeLead:
-    "Still circling these. Open questions I keep running into - originality, identity, what making is worth when the model can answer. Not essays. Just the shelf I'm still walking.",
+    'Questions I keep coming back to, like originality, identity and what making is worth when AI can answer. Not essays yet.',
   tags: [
     'Creativity and originality',
     'Human identity and technology',
@@ -182,13 +182,13 @@ export const philosophyFaq = [
 
 export const aboutWorld = {
   label: 'About',
-  headline: { before: 'Different mediums.', emphasis: 'One mind.', after: '' },
+  headline: { before: 'A few different things,', emphasis: 'all me.', after: '' },
 } as const;
 
 export const projectsWorld = {
   label: 'Selected work',
   anchor: '/projects#studies',
   enter: 'The studies',
-  headline: { before: 'Five studies, then the site -', emphasis: 'by the mechanism.', after: '' },
-  lead: 'Six entries on one spine. Sidequest opens; the portfolio closes as 01. Each block is the mechanism, the refusal, and the trade-off underneath.',
+  headline: { before: 'Five projects and this site,', emphasis: 'and how they work.', after: '' },
+  lead: 'Sidequest is first and this portfolio is last. Each one covers how it works and the trade-offs.',
 } as const;

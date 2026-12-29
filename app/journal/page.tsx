@@ -75,7 +75,7 @@ export default async function JournalPage({
         eyebrow="Guest journal"
         eyebrowPlacement="aside"
         live
-        title="Leave one line in the margin."
+        title="Leave me a note."
         description="The name you choose is public. Your email is not. One note for each Google or GitHub account."
       >
         <JournalAvatarCircles notes={wallNotes} />

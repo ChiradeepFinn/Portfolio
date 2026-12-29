@@ -32,7 +32,7 @@ const destinations: readonly Destination[] = [
   {
     index: '01',
     label: 'Photography',
-    copy: 'Light, weather, and the ordinary things worth remembering.',
+    copy: 'Light, weather and everyday things.',
     href: '/archive/photography',
     icon: Camera,
     wash: 'from-[#16233f] via-[#0d0f16] to-transparent',
@@ -40,7 +40,7 @@ const destinations: readonly Destination[] = [
   {
     index: '02',
     label: 'Artwork',
-    copy: 'Canvas, texture, and colour - the other side of the same practice.',
+    copy: 'Canvas, texture and colour.',
     href: '/archive/artwork',
     icon: Palette,
     wash: 'from-[#2a1526] via-[#150e15] to-transparent',
@@ -48,7 +48,7 @@ const destinations: readonly Destination[] = [
   {
     index: '03',
     label: 'Books',
-    copy: 'The Inward Silhouette, and the rest of the shelf.',
+    copy: 'The Inward Silhouette and my other book.',
     href: '/archive/books',
     icon: BookOpen,
     wash: 'from-[#2a1e15] via-[#161110] to-transparent',
@@ -56,7 +56,7 @@ const destinations: readonly Destination[] = [
   {
     index: '04',
     label: 'Research',
-    copy: 'Questions worth investigating, written up properly.',
+    copy: 'Questions I’m studying, written up.',
     href: '/archive/research',
     icon: FlaskConical,
     wash: 'from-[#0d2426] via-[#0b1517] to-transparent',
@@ -64,7 +64,7 @@ const destinations: readonly Destination[] = [
   {
     index: '05',
     label: 'Philosophy',
-    copy: 'Essays and questions. A piece appears when it has been written.',
+    copy: 'Essays and questions. I add them as I write them.',
     href: '/philosophy',
     icon: ScrollText,
     wash: 'from-[#1a1a22] via-[#101014] to-transparent',
@@ -72,7 +72,7 @@ const destinations: readonly Destination[] = [
   {
     index: '06',
     label: 'Certifications',
-    copy: 'The proof shelf, kept deliberately quiet.',
+    copy: 'My certificates.',
     href: '/archive/certifications',
     icon: BadgeCheck,
     wash: 'from-[#151a2e] via-[#0d0f16] to-transparent',
@@ -125,10 +125,10 @@ export default function ArchivePage() {
         eyebrowPlacement="inline"
         title={
           <>
-            Every room, <GradientWord>one practice.</GradientWord>
+            Everything, <GradientWord>in one place.</GradientWord>
           </>
         }
-        description="This is an entrance, not an index. Each room holds its own collection and its own way of looking."
+        description="Pick a section and have a look."
         atmosphere="atmos-gallery"
       />
 

@@ -51,7 +51,7 @@ export const timelineChapters: readonly TimelineChapter[] = [
     slug: 'before-the-beginning',
     phase: 'past',
     label: 'Before the beginning',
-    title: 'The chapter that changed everything',
+    title: 'A big change',
     subtitle: 'What could I make of my life?',
     paragraphs: [
       'There was a time when life looked very different from the future I imagined. A major change in my family brought my mother, my younger brother, and me to my maternal grandparents’ home.',
@@ -67,7 +67,7 @@ export const timelineChapters: readonly TimelineChapter[] = [
     label: '2020',
     dateTime: '2020',
     title: 'The first spark',
-    subtitle: 'Curiosity became my own world.',
+    subtitle: 'I got really curious.',
     paragraphs: [
       'When the world slowed down during the pandemic, I found myself exploring it in a different way. I spent time researching, following questions, and discovering subjects I had never thought deeply about before.',
       'This was also the year I began coding. I was only at the beginning, but the idea that I could use technology to build something of my own stayed with me.',
@@ -178,8 +178,8 @@ export const timelineChapters: readonly TimelineChapter[] = [
 ];
 
 export const timelineClosing = {
-  lead: 'This is not the end of the story.',
-  rest: 'It’s the part I’m writing now.',
+  lead: 'That’s where',
+  rest: 'I am now.',
 } as const;
 
 export const seedTimeline: readonly TimelineItem[] = timelineChapters.map((chapter) => ({

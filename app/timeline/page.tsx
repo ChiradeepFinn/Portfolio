@@ -22,10 +22,10 @@ export default function TimelinePage() {
         <Container className="pt-36 pb-6 sm:pt-44 sm:pb-8">
           <p className="eyebrow text-muted-2">The story so far</p>
           <h1 className="display mt-5 max-w-3xl text-balance text-[clamp(2.6rem,6.4vw,4.75rem)] text-foreground">
-            A life <GradientWord>in progress.</GradientWord>
+            My story <GradientWord>so far.</GradientWord>
           </h1>
           <p className="body-copy mt-6 max-w-xl">
-            Not a story of having everything figured out. A story of slowly discovering what I could become.
+            I haven&apos;t figured everything out. I&apos;m still finding out what I can become.
           </p>
           <ul className="meta mt-8 flex flex-wrap gap-x-5 gap-y-2 uppercase tracking-[0.16em]">
             {disciplines.map((word) => (
@@ -45,7 +45,7 @@ export default function TimelinePage() {
 
         <blockquote className="max-w-2xl border-t border-border pt-8">
           <p className="font-display text-[clamp(1.45rem,2.8vw,2.05rem)] leading-snug text-foreground">
-            Every version of me led here.
+            How I got here.
           </p>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-muted">
             I didn&apos;t have the whole picture. I started with curiosity.
